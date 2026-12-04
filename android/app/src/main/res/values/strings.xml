@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mrcd</string>
+
+    <string name="brand_title">MERCADO</string>
+    <string name="splash_subtitle">SORT THE STALLS BEFORE THE MARKET CLOSES</string>
+    <string name="splash_loading">LOADING THE MARKET</string>
+    <string name="disclaimer_short">FICTIONAL COINS ONLY · 18+</string>
+    <string name="disclaimer_long">FICTIONAL COINS ONLY · NO REAL MONEY · 18+</string>
+    <string name="disclaimer_settings">OFFLINE · FICTIONAL COINS ONLY · 18+</string>
+
+    <string name="logo_description">Painted market sign</string>
+    <string name="coin_badge">★ %1$s</string>
+    <string name="coin_badge_description">Market takings</string>
+
+    <string name="menu_tagline">MARKET DAY %1$d OF 12 · THREE ORDERS TO FILL</string>
+    <string name="menu_shelf_title">TODAY AT THE MARKET</string>
+    <string name="menu_hint">TAP A CRATE, THEN TAP ITS STALL</string>
+    <string name="cta_play">PLAY</string>
+    <string name="cta_play_again">PLAY AGAIN</string>
+
+    <string name="stat_stalls">STALLS</string>
+    <string name="stat_takings">TAKINGS</string>
+    <string name="stat_best_day">BEST DAY</string>
+    <string name="stat_combo">COMBO</string>
+    <string name="stat_strikes">STRIKES</string>
+    <string name="stat_sorted">SORTED</string>
+    <string name="stat_crates_sorted">CRATES SORTED</string>
+    <string name="stat_best_combo">BEST COMBO</string>
+    <string name="stat_orders_filled">ORDERS FILLED</string>
+    <string name="stat_coins_earned">COINS EARNED</string>
+
+    <string name="nav_levels">LEVELS</string>
+    <string name="nav_levels_sub">STAGE %1$d/12</string>
+    <string name="nav_collection">COLLECTION</string>
+    <string name="nav_missions">MISSIONS</string>
+    <string name="nav_missions_sub">%1$d ACTIVE</string>
+    <string name="nav_tutorial">TUTORIAL</string>
+    <string name="nav_settings">SETTINGS</string>
+
+    <string name="value_fraction">%1$d/%2$d</string>
+    <string name="value_combo">×%1$d</string>
+    <string name="value_dash">—</string>
+    <string name="value_gain">+%1$s</string>
+    <string name="score_token">+%1$d</string>
+    <string name="mark_check">✓</string>
+
+    <string name="goods_fruit">FRUIT</string>
+    <string name="goods_bread">BREAD</string>
+    <string name="goods_fish">FISH</string>
+    <string name="goods_flowers">FLOWERS</string>
+    <string name="goods_pottery">POTTERY</string>
+
+    <string name="tag_a">[A]</string>
+    <string name="tag_b">[B]</string>
+    <string name="tag_c">[C]</string>
+    <string name="tag_d">[D]</string>
+    <string name="tag_e">[E]</string>
+
+    <string name="tier_common">COMMON</string>
+    <string name="tier_fine">FINE</string>
+    <string name="tier_prize">PRIZE</string>
+
+    <string name="pace_calm">CALM</string>
+    <string name="pace_market_day">MARKET DAY</string>
+    <string name="pace_rush">RUSH</string>
+
+    <string name="mission_sort_crates">SORT %1$d CRATES</string>
+    <string name="mission_reach_combo">REACH A ×%1$d COMBO</string>
+    <string name="mission_fill_cards">FILL %1$d ORDER CARDS IN ONE DAY</string>
+    <string name="mission_no_strikes">FINISH A DAY WITH NO STRIKES</string>
+    <string name="mission_sort_flowers">SORT %1$d FLOWER CRATES</string>
+    <string name="mission_earn_takings">EARN %1$d TAKINGS</string>
+
+    <string name="state_locked">LOCKED</string>
+    <string name="state_open">TRADING</string>
+    <string name="state_selected">SELECTED</string>
+    <string name="state_queued">QUEUED</string>
+    <string name="state_owned">ON THE SHELF</string>
+    <string name="state_current">CURRENT STAGE</string>
+    <string name="state_done">CLEARED</string>
+    <string name="state_claimed">✓ CLAIMED</string>
+    <string name="state_available">READY</string>
+    <string name="state_blocked">NOT READY</string>
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+
+    <string name="stall_locked_hint">EXPAND IN COLLECTION</string>
+    <string name="order_caption">ORDER %1$d OF %2$d</string>
+    <string name="order_all_done">ALL ORDER CARDS FILLED</string>
+    <string name="stage_label">STAGE %1$d · MARKET DAY</string>
+    <string name="stage_number">STAGE %1$d</string>
+    <string name="stage_locked_hint">EARN A STAR ON STAGE %1$d</string>
+    <string name="expansion_title">EXPANSION PLOT · CRATES SORTED</string>
+    <string name="expansion_card_title">EXPAND THE MARKETPLACE</string>
+    <string name="expansion_all_open">EVERY STALL IS TRADING</string>
+
+    <string name="action_back_hub">Back to the market hub</string>
+    <string name="action_pause">Pause the market day</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_restart_day">RESTART DAY</string>
+    <string name="action_menu">MENU</string>
+    <string name="action_back">BACK</string>
+    <string name="action_next">NEXT</string>
+    <string name="action_close">CLOSE</string>
+    <string name="action_cancel">CANCEL</string>
+    <string name="action_reset">RESET</string>
+    <string name="action_claim">CLAIM</string>
+    <string name="action_buy_stall">BUY STALL</string>
+
+    <string name="result_takings">MARKET TAKINGS</string>
+    <string name="result_market_closed">MARKET CLOSED</string>
+    <string name="result_stall_shut">STALL SHUT EARLY</string>
+    <string name="result_breakdown">CRATES BY STALL</string>
+    <string name="result_empty">NO CRATES SORTED TODAY</string>
+    <string name="unlock_banner">NEW SHELF: %1$s %2$s</string>
+    <string name="seed_line">MARKET SEED %1$d</string>
+
+    <string name="pause_title">MARKET PAUSED</string>
+    <string name="pause_body">THE STALLS ARE ON HOLD UNTIL YOU COME BACK.</string>
+    <string name="reset_title">RESET MARKET</string>
+    <string name="reset_body">THIS CLEARS TAKINGS, STARS, STALLS, THE COLLECTION AND MISSIONS.</string>
+
+    <string name="tutorial_header">HOW IT WORKS</string>
+    <string name="tutorial_subtitle">FOUR STEPS TO A MARKET DAY</string>
+    <string name="tutorial_title_1">PICK A CRATE</string>
+    <string name="tutorial_body_1">THE FRONT CRATE IS READY. TAP ANY CRATE IN THE BELT TO PICK A DIFFERENT ONE.</string>
+    <string name="tutorial_title_2">FILL THE STALL</string>
+    <string name="tutorial_body_2">TAP THE STALL WITH THE SAME GOODS. A WRONG STALL COSTS ONE OF YOUR THREE STRIKES.</string>
+    <string name="tutorial_title_3">CLEAR THE ORDER CARD</string>
+    <string name="tutorial_body_3">EACH ORDER CARD ASKS FOR A FEW CRATES. FILL THREE CARDS BEFORE THE DAY TIMER RUNS OUT.</string>
+    <string name="tutorial_title_4">KEEP THE CHAIN</string>
+    <string name="tutorial_body_4">EVERY CORRECT SORT RAISES THE COMBO AND THE SCORE. AT COMBO 5 A GOLDEN CRATE APPEARS. SORT IT WITHIN FOUR SECONDS TO DOUBLE THE CARD BONUS.</string>
+
+    <string name="levelmap_header">MARKET LANE</string>
+    <string name="levelmap_stars">STARS %1$d/%2$d</string>
+
+    <string name="collection_header">COLLECTION</string>
+    <string name="collection_progress">%1$d OF %2$d ON THE SHELVES</string>
+    <string name="collection_empty">NOTHING ON THE SHELVES YET · SORT A MARKET DAY</string>
+    <string name="collection_requirement">SORT %1$d MORE</string>
+
+    <string name="missions_header">MISSIONS</string>
+    <string name="missions_empty">ALL ORDERS DONE · NEW ONES ARRIVING</string>
+
+    <string name="settings_header">SETTINGS</string>
+    <string name="settings_subtitle">EVERY CHOICE CHANGES THE MARKET DAY</string>
+    <string name="settings_pace">MARKET PACE</string>
+    <string name="settings_pace_hint">DAY TIMER AND HOW FAR THE BELT LOOKS AHEAD</string>
+    <string name="settings_tags">COLOUR-BLIND TAGS</string>
+    <string name="settings_tags_hint">LETTER BADGES ON EVERY STALL AND CRATE</string>
+    <string name="settings_hints">CONTROL HINTS</string>
+    <string name="settings_hints_hint">SHOW THE CONTROL LINE UNDER THE BELT</string>
+    <string name="settings_reset">RESET MARKET</string>
+</resources>
